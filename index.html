@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Grades</h1>
+        
+        <div class="input-group">
+            <div class="input-wrapper">
+                <input type="text" id="subject" placeholder="Subject Name">
+            </div>
+            <div class="input-wrapper">
+                <input type="number" id="score" placeholder="Score (0-100)" min="0" max="100">
+            </div>
+            <button class="btn-add" onclick="addSubject()">Add</button>
+        </div>
+
+        <ul class="subject-list" id="subjectList">
+            <!-- Items will be added here -->
+        </ul>
+
+        <div class="results-area">
+            <div class="result-grid">
+                <div class="result-item">
+                    <h3>Total Score</h3>
+                    <div class="result-value" id="totalScore">0</div>
+                </div>
+                <div class="result-item">
+                    <h3>Average</h3>
+                    <div class="result-value" id="averageScore">0</div>
+                </div>
+                <div class="result-item">
+                    <h3>Grade</h3>
+                    <div class="grade-value" id="gradeLabel">-</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
